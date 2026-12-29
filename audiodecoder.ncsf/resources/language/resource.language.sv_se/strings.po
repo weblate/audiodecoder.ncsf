@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-04-07 16:57+0000\n"
+"PO-Revision-Date: 2026-12-29 07:58+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audiodecoder-ncsf/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "NCSF (Nitro Composer Sound Format) Audio Decoder"
@@ -23,7 +23,7 @@ msgstr "NCSF-ljudavkodare (Nitro Composer Sound Format)"
 
 msgctxt "Addon Description"
 msgid "Adds decoding support for Nitro Composer Sound Format files (.NCSF/.MININCSF).[CR][CR]Nitro Composer Sound Format (NCSF) is a PSF-style for Nintendo DS music, specifically music that was created via Nitro Composer, a tracker-like composer that is part of Nintendo's Nitro SDK for the Nintendo DS."
-msgstr "Lägger till avkodningsstöd för Nitro Composer Sound Format-filer (.NCSF/.MININCSF).[CR][CR]Nitro Composer Sound Format (NCSF) är en PSF-stil för Nintendo DS-musik, särskilt musik som skapats via Nitro Composer, en trackerliknande kompositör som ingår i Nintendos Nitro SDK för Nintendo DS."
+msgstr "Lägger till avkodningsstöd för Nitro Composer Sound Format-filer (.NCSF/.MININCSF).[CR][CR]Nitro Composer Sound Format (NCSF) är ett PSF-baserat format för Nintendo DS-musik, särskilt musik skapad med Nitro Composer, en trackerliknande musikskapare som ingår i Nintendos Nitro SDK för Nintendo DS."
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
@@ -66,23 +66,23 @@ msgstr "{0:d} ms"
 
 msgctxt "#30008"
 msgid "Suppress opening silence"
-msgstr "Ta bort tystnaden vid öppning"
+msgstr "Ta bort inledande tystnad"
 
 msgctxt "#30009"
 msgid "Some files start with silent data, this prevents it and looks for the beginning."
-msgstr "Vissa filer börjar med tysta data, detta förhindrar det och letar efter början."
+msgstr "Vissa filer börjar med tysta data. Det här alternativet hoppar över dem och söker efter början."
 
 msgctxt "#30010"
 msgid "Suppress end silence"
-msgstr "Ta bort tystnaden i slutet"
+msgstr "Ta bort avslutande tystnad"
 
 msgctxt "#30011"
 msgid "Some files end with silent data, this prevents it and looks for the end."
-msgstr "Vissa filer slutar med tysta data, detta förhindrar det och letar efter slutet."
+msgstr "Vissa filer slutar med tysta data. Det här alternativet hoppar över dem och söker efter slutet."
 
 msgctxt "#30012"
 msgid "Second of silence to check"
-msgstr "Sekunder av tystnad att kontrollera"
+msgstr "Sekunder med tystnad att kontrollera"
 
 msgctxt "#30013"
 msgid "How many silent seconds are allowed before playback is stopped."
